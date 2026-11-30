@@ -100,6 +100,8 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 
 ## GitHub activity
 
+[![Tilak1612 GitHub contribution graph](https://ghchart.rshah.org/2563eb/Tilak1612)](https://github.com/Tilak1612#js-contribution-activity-description)
+
 See my [GitHub contribution graph](https://github.com/Tilak1612#js-contribution-activity-description) for the past year of activity.
 
 [Repositories](https://github.com/Tilak1612?tab=repositories) · [Contribution activity](https://github.com/Tilak1612#contribution-activity)
