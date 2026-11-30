@@ -100,11 +100,7 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 
 ## GitHub activity
 
-<p align="center">
-  <a href="https://github.com/Tilak1612#contribution-activity">
-    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tilak1612&amp;theme=github_dark_dimmed" alt="Tilak Raj's public GitHub activity" width="100%" />
-  </a>
-</p>
+See my [GitHub contribution graph](https://github.com/Tilak1612#js-contribution-activity-description) for the past year of activity.
 
 [Repositories](https://github.com/Tilak1612?tab=repositories) · [Contribution activity](https://github.com/Tilak1612#contribution-activity)
 
