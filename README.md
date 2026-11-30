@@ -22,6 +22,16 @@ I built [BuildersBridge](https://www.buildersbridge.ca/) to help residential bui
 
 [Explore BuildersBridge](https://www.buildersbridge.ca/)
 
+## Finovra AI case study
+
+I built [Finovra AI](https://www.finovra-ai.com/) so finance teams can ask questions about their books, check the entries behind the answers, and review AI-drafted work before it posts.
+
+**Trace an answer to the ledger.** Ask what the business spent on software last month. Finovra calculates the answer from the posted ledger and links to the entries behind the total. A reviewer can open those entries and check what was included.
+
+**Review a draft before posting.** If the AI suggests categorizing a card charge as Software subscriptions, the reviewer sees the original bank line, the proposed account, and the AI's reasoning. They can edit, reject, or send back the draft. Posting requires approval from a different person than the one who submitted it.
+
+[Try the sample ledger and review workflow](https://www.finovra-ai.com/)
+
 ## Product portfolio
 
 <table>
