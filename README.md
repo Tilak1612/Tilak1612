@@ -48,3 +48,10 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 ## GitHub
 
 [Repositories](https://github.com/Tilak1612?tab=repositories) · [Contribution activity](https://github.com/Tilak1612#contribution-activity)
+
+
+## Social links
+
+**Brainfy AI** · [LinkedIn](https://www.linkedin.com/company/brainfyai) · [X](https://x.com/Brainfy_AI) · [Facebook](https://www.facebook.com/share/1B9gbdnFmu/?mibextid=wwXIfr) · [YouTube](https://www.youtube.com/@BrainfyAI) · [Instagram](https://www.instagram.com/brainfy_ai/)
+
+**Brainfy Studio** · [Facebook](https://www.facebook.com/profile.php?id=61596577763577) · [LinkedIn](https://www.linkedin.com/company/brainfystudio/) · [Pinterest](https://www.pinterest.com/brainfystudio/) · [YouTube](https://www.youtube.com/@BrainfyStudioOfficial) · [Instagram](https://www.instagram.com/brainfy_studio/) · [Reddit](https://www.reddit.com/user/Tilak_Raj_tech/) · [TikTok](https://www.tiktok.com/@brainfy_studio)
