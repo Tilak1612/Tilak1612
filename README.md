@@ -17,50 +17,60 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.buildersbridge.ca/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.buildersbridge.ca/" alt="BuildersBridge homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.buildersbridge.ca/">BuildersBridge</a></strong><br />
       Helps builders manage leads, estimates, crews, projects, invoices, and payments in one place.
     </td>
     <td width="50%" valign="top">
+      <a href="https://www.finovra-ai.com/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.finovra-ai.com/" alt="Finovra homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.finovra-ai.com/">Finovra</a></strong><br />
       Answers questions about the books with links to ledger entries and lets people review AI-drafted work before posting.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.realtordesk.ai/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.realtordesk.ai/" alt="RealtorDesk AI homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.realtordesk.ai/">RealtorDesk AI</a></strong><br />
       Gives Canadian real estate agents a bilingual CRM for lead qualification, conversations, and deal tracking.
     </td>
     <td width="50%" valign="top">
+      <a href="https://www.covioiq.com/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.covioiq.com/" alt="CovioIQ homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.covioiq.com/">CovioIQ</a></strong><br />
       Helps insurance brokers prioritize renewals using churn-risk signals and their underlying reasons.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.canadacomplianceai.ca/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.canadacomplianceai.ca/" alt="Canada Compliance AI homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.canadacomplianceai.ca/">Canada Compliance AI</a></strong><br />
       Helps businesses assess privacy and anti-spam obligations, track tasks, and maintain a breach register.
     </td>
     <td width="50%" valign="top">
+      <a href="https://www.navlyt.com/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.navlyt.com/" alt="Navlyt homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.navlyt.com/">Navlyt</a></strong><br />
       Reviews aviation manuals against FAA Part 135 requirements and cites the clause behind each finding.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.agriintel.ca/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.agriintel.ca/" alt="AgriIntel homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.agriintel.ca/">AgriIntel</a></strong><br />
       Gives Canadian farms local weather, spray-window guidance, and frost alerts.
     </td>
     <td width="50%" valign="top">
+      <a href="https://www.indigenousrising.ai/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.indigenousrising.ai/" alt="Indigenous Rising AI homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.indigenousrising.ai/">Indigenous Rising AI</a></strong><br />
       Helps Indigenous entrepreneurs find funding, develop business plans, and access training.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://www.petvitale.com/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.petvitale.com/" alt="PetVitale homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.petvitale.com/">PetVitale</a></strong><br />
       Organizes pet health records, medications, vaccinations, and care reminders.
     </td>
     <td width="50%" valign="top">
+      <a href="https://www.brainfystudio.com/"><img src="https://image.thum.io/get/width/720/crop/720/noanimate/https://www.brainfystudio.com/" alt="Brainfy Studio homepage screenshot" width="340" /></a><br />
       <strong><a href="https://www.brainfystudio.com/">Brainfy Studio</a></strong><br />
       Publishes downloadable business templates, planners, and original children's storybooks.
     </td>
