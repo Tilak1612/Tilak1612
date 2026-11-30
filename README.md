@@ -102,11 +102,11 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 
 | Area | Tools |
 | --- | --- |
-| Frontend | TypeScript, React, Next.js, Tailwind CSS |
-| Backend and data | Next.js, Supabase, PostgreSQL |
-| AI | Anthropic Claude, OpenAI, Google Gemini |
-| Payments | Stripe |
-| Deployment and monitoring | Vercel, GitHub Actions, Sentry |
+| Frontend | <img src="https://img.shields.io/badge/TypeScript-235A97?style=flat-square&amp;logo=typescript&amp;logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-14546A?style=flat-square&amp;logo=react&amp;logoColor=white" alt="React" /> <img src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-155E75?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" /> |
+| Backend and data | <img src="https://img.shields.io/badge/Next.js-30363D?style=flat-square&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Supabase-166534?style=flat-square&amp;logo=supabase&amp;logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL" /> |
+| AI | <img src="https://img.shields.io/badge/Anthropic%20Claude-99472C?style=flat-square&amp;logo=claude&amp;logoColor=white" alt="Anthropic Claude" /> <img src="https://img.shields.io/badge/OpenAI-334155?style=flat-square&amp;logo=openai&amp;logoColor=white" alt="OpenAI" /> <img src="https://img.shields.io/badge/Google%20Gemini-3154AB?style=flat-square&amp;logo=googlegemini&amp;logoColor=white" alt="Google Gemini" /> |
+| Payments | <img src="https://img.shields.io/badge/Stripe-5146BC?style=flat-square&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /> |
+| Deployment and monitoring | <img src="https://img.shields.io/badge/Vercel-30363D?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Vercel" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2255A4?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Sentry-633E79?style=flat-square&amp;logo=sentry&amp;logoColor=white" alt="Sentry" /> |
 
 ## GitHub activity
 
