@@ -2,38 +2,91 @@
 
 <p align="center"><strong>Founding Engineer · AI Product Engineer · Founder of Brainfy AI Inc.</strong></p>
 
-<p align="center">Langley, BC, Canada · 13+ years in software engineering</p>
+<p align="center">13+ years in software engineering · Langley, BC, Canada</p>
 
 <p align="center">
-  <a href="https://www.brainfyai.com/">Brainfy AI</a> ·
-  <a href="https://www.brainfyai.com/about">About</a> ·
-  <a href="mailto:support@brainfyai.com">Contact</a>
+  <a href="https://www.brainfyai.com/"><img src="https://img.shields.io/badge/Brainfy%20AI-1D4ED8?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Brainfy AI" /></a>
+  <a href="https://www.linkedin.com/company/brainfyai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:support@brainfyai.com"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge&amp;logo=maildotru&amp;logoColor=white" alt="Contact" /></a>
 </p>
 
-I build and operate AI software at Brainfy AI. I take products from discovery and technical design through development, deployment, and support. My work spans industry-specific SaaS, business websites, CRM automation, and AI-assisted workflows.
+I build and operate AI software at Brainfy AI. I take products from discovery and technical design through development, deployment, and support. My work spans industry-specific SaaS, business websites, CRM automation, and AI-assisted workflows. [About Brainfy AI](https://www.brainfyai.com/about)
 
-## Products I build
+## Product portfolio
 
-| Product | What it does |
-| --- | --- |
-| [BuildersBridge](https://www.buildersbridge.ca/) | Helps builders manage leads, estimates, crews, projects, invoices, and payments in one place. |
-| [Finovra](https://www.finovra-ai.com/) | Answers questions about the books with links to ledger entries and lets people review AI-drafted work before posting. |
-| [RealtorDesk AI](https://www.realtordesk.ai/) | Gives Canadian real estate agents a bilingual CRM for lead qualification, conversations, and deal tracking. |
-| [CovioIQ](https://www.covioiq.com/) | Helps insurance brokers prioritize renewals using churn-risk signals and their underlying reasons. |
-| [Canada Compliance AI](https://www.canadacomplianceai.ca/) | Helps businesses assess privacy and anti-spam obligations, track tasks, and maintain a breach register. |
-| [Navlyt](https://www.navlyt.com/) | Reviews aviation manuals against FAA Part 135 requirements and cites the clause behind each finding. |
-| [AgriIntel](https://www.agriintel.ca/) | Gives Canadian farms local weather, spray-window guidance, and frost alerts. |
-| [Indigenous Rising AI](https://www.indigenousrising.ai/) | Helps Indigenous entrepreneurs find funding, develop business plans, and access training. |
-| [PetVitale](https://www.petvitale.com/) | Organizes pet health records, medications, vaccinations, and care reminders. |
-| [Brainfy Studio](https://www.brainfystudio.com/) | Publishes downloadable business templates, planners, and original children's storybooks. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.buildersbridge.ca/">BuildersBridge</a></strong><br />
+      Helps builders manage leads, estimates, crews, projects, invoices, and payments in one place.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.finovra-ai.com/">Finovra</a></strong><br />
+      Answers questions about the books with links to ledger entries and lets people review AI-drafted work before posting.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.realtordesk.ai/">RealtorDesk AI</a></strong><br />
+      Gives Canadian real estate agents a bilingual CRM for lead qualification, conversations, and deal tracking.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.covioiq.com/">CovioIQ</a></strong><br />
+      Helps insurance brokers prioritize renewals using churn-risk signals and their underlying reasons.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.canadacomplianceai.ca/">Canada Compliance AI</a></strong><br />
+      Helps businesses assess privacy and anti-spam obligations, track tasks, and maintain a breach register.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.navlyt.com/">Navlyt</a></strong><br />
+      Reviews aviation manuals against FAA Part 135 requirements and cites the clause behind each finding.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.agriintel.ca/">AgriIntel</a></strong><br />
+      Gives Canadian farms local weather, spray-window guidance, and frost alerts.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.indigenousrising.ai/">Indigenous Rising AI</a></strong><br />
+      Helps Indigenous entrepreneurs find funding, develop business plans, and access training.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.petvitale.com/">PetVitale</a></strong><br />
+      Organizes pet health records, medications, vaccinations, and care reminders.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.brainfystudio.com/">Brainfy Studio</a></strong><br />
+      Publishes downloadable business templates, planners, and original children's storybooks.
+    </td>
+  </tr>
+</table>
 
 ## Selected client work
 
-| Website | What we built |
-| --- | --- |
-| [Prime Renovations](https://www.primerenovations.info/) | A renovation website with service pages and quote request forms. |
-| [Trendz Furniture](https://www.trendzfurniture.ca/) | An online showroom with browsable collections, a cart, and financing and delivery information. |
-| [Gateway Furniture](https://www.gatewayfurniture.ca/) | A showroom catalogue with product collections, offers, and delivery information. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.primerenovations.info/">Prime Renovations</a></strong><br />
+      A renovation website with service pages and quote request forms.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.trendzfurniture.ca/">Trendz Furniture</a></strong><br />
+      An online showroom with browsable collections, a cart, and financing and delivery information.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://www.gatewayfurniture.ca/">Gateway Furniture</a></strong><br />
+      A showroom catalogue with product collections, offers, and delivery information.
+    </td>
+  </tr>
+</table>
 
 ## Engineering stack
 
@@ -45,10 +98,15 @@ I build and operate AI software at Brainfy AI. I take products from discovery an
 | Payments | Stripe |
 | Deployment and monitoring | Vercel, GitHub Actions, Sentry |
 
-## GitHub
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/Tilak1612#contribution-activity">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tilak1612&amp;theme=github_dark_dimmed" alt="Tilak Raj's public GitHub activity" width="100%" />
+  </a>
+</p>
 
 [Repositories](https://github.com/Tilak1612?tab=repositories) · [Contribution activity](https://github.com/Tilak1612#contribution-activity)
-
 
 ## Social links
 
