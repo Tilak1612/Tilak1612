@@ -12,6 +12,16 @@
 
 I build and operate AI software at Brainfy AI. I take products from discovery and technical design through development, deployment, and support. My work spans industry-specific SaaS, business websites, CRM automation, and AI-assisted workflows. [About Brainfy AI](https://www.brainfyai.com/about)
 
+## BuildersBridge case study
+
+I built [BuildersBridge](https://www.buildersbridge.ca/) to help residential builders and remodelers manage leads, estimates, crews, projects, and invoicing in one workspace. I led product discovery, engineering, deployment, and pilot testing.
+
+**Engineering decision.** I separated invoice exports from payment updates so each could be verified independently. I also preserved the link between a BuildersBridge invoice and its accounting record when a workspace reconnected.
+
+**What I verified.** A Xero production pilot exported three CAD invoices as drafts with the expected GST treatment. In QuickBooks Online Sandbox, I verified invoice export, payment readback, and reconnect behavior. I also checked that a credit did not count as a cash payment.
+
+[Explore BuildersBridge](https://www.buildersbridge.ca/)
+
 ## Product portfolio
 
 <table>
